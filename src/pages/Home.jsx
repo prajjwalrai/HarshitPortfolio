@@ -2,6 +2,7 @@ import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
 import { FaGithub, FaLinkedin, FaTwitter, FaDownload } from 'react-icons/fa'
 import { useState, useEffect, useRef } from 'react'
 import profileImg from '../newprofilepic.jpeg'
+import resumePdf from '../data/Harshit_Tiwari_Resume.pdf'
 import { personalInfo } from '../data/portfolioData'
 
 const socialLinks = [
@@ -278,21 +279,19 @@ const Home = () => {
                             </motion.p>
 
                             <motion.div className="hero-cta" variants={itemVariants}>
-                                {personalInfo.resumeLink && (
-                                    <motion.a
-                                        href={personalInfo.resumeLink}
-                                        download="Harshit_Tiwari_Resume.pdf"
-                                        className="btn-primary glow-btn"
-                                        whileHover={{
-                                            scale: 1.05,
-                                            boxShadow: "0 0 40px rgba(var(--accent-rgb), 0.4)",
-                                        }}
-                                        whileTap={{ scale: 0.95 }}
-                                    >
-                                        <span>Download Resume</span>
-                                        <FaDownload />
-                                    </motion.a>
-                                )}
+                                <motion.a
+                                    href={resumePdf}
+                                    download="Harshit_Tiwari_CV.pdf"
+                                    className="btn-primary glow-btn"
+                                    whileHover={{
+                                        scale: 1.05,
+                                        boxShadow: "0 0 40px rgba(var(--accent-rgb), 0.4)",
+                                    }}
+                                    whileTap={{ scale: 0.95 }}
+                                >
+                                    <span>My CV</span>
+                                    <FaDownload />
+                                </motion.a>
                                 <motion.a
                                     href="#contact"
                                     className="btn-outline"

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title description">
+  <title id="title">Multan Origins Multani Mitti Facial Clay</title>
+  <desc id="description">A branded facial clay jar with a bowl of Multani Mitti, brush, and botanical accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e8d2"/>
+      <stop offset="0.55" stop-color="#d8b98f"/>
+      <stop offset="1" stop-color="#a96c49"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e5ddcb"/>
+      <stop offset="0.18" stop-color="#fffdf5"/>
+      <stop offset="0.78" stop-color="#f8f2e7"/>
+      <stop offset="1" stop-color="#d7cdbb"/>
+    </linearGradient>
+    <linearGradient id="clay" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#bd8c61"/>
+      <stop offset="1" stop-color="#79503a"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4c6350"/>
+      <stop offset="1" stop-color="#263d34"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16"/>
+      <feOffset dy="18"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#background)"/>
+  <circle cx="934" cy="180" r="278" fill="#fff3dc" opacity=".22"/>
+  <path d="M0 620C240 560 390 692 610 630s400-81 590-22v192H0Z" fill="#71533c" opacity=".2"/>
+  <path d="M82 628c-74-110-56-221 20-312 4 100 48 160 38 231-7 45-27 70-58 81Z" fill="#526b4c" opacity=".82"/>
+  <path d="M113 579c57-133 144-186 231-207-65 74-82 149-151 197-28 20-53 20-80 10Z" fill="#71845c" opacity=".9"/>
+  <path d="M100 619c30-94 70-170 130-239" fill="none" stroke="#d4d0a6" stroke-width="5" opacity=".75"/>
+  <path d="M144 566c34-58 92-116 150-150" fill="none" stroke="#d4d0a6" stroke-width="4" opacity=".7"/>
+  <ellipse cx="550" cy="682" rx="395" ry="61" fill="#543c2f" opacity=".22"/>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="342" cy="619" rx="208" ry="61" fill="#22372f"/>
+    <path d="M134 587c19 118 92 174 207 174s188-56 207-174Z" fill="url(#bowl)"/>
+    <ellipse cx="342" cy="587" rx="208" ry="67" fill="#d4b28b"/>
+    <ellipse cx="342" cy="579" rx="183" ry="48" fill="url(#clay)"/>
+    <path d="M207 574c61-42 115-47 168-23 27 12 51 9 91-6-44 50-102 75-164 69-42-4-72-20-95-40Z" fill="#d0a477" opacity=".72"/>
+    <circle cx="286" cy="568" r="7" fill="#e1c096" opacity=".7"/>
+    <circle cx="390" cy="590" r="5" fill="#e1c096" opacity=".65"/>
+    <circle cx="336" cy="551" r="4" fill="#e1c096" opacity=".7"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="638" y="263" width="382" height="404" rx="54" fill="url(#jar)"/>
+    <ellipse cx="829" cy="267" rx="191" ry="37" fill="#fffdf7"/>
+    <rect x="638" y="242" width="382" height="65" rx="19" fill="#334a3e"/>
+    <ellipse cx="829" cy="245" rx="191" ry="24" fill="#526b55"/>
+    <path d="M672 324h314v289H672z" fill="#e9ddc5" opacity=".7"/>
+    <path d="M687 344h284v248H687z" fill="#f7f0e2" stroke="#d4c2a2" stroke-width="2"/>
+    <path d="M712 379h234" stroke="#8b6446" stroke-width="3" opacity=".65"/>
+    <text x="829" y="419" text-anchor="middle" fill="#31483c" font-family="Georgia,serif" font-size="27" letter-spacing="4">MULTAN ORIGINS</text>
+    <text x="829" y="474" text-anchor="middle" fill="#75513a" font-family="Georgia,serif" font-size="31" font-weight="bold" letter-spacing="2">MULTANI MITTI</text>
+    <text x="829" y="513" text-anchor="middle" fill="#52634c" font-family="Arial,sans-serif" font-size="20" letter-spacing="4">FACIAL CLAY MASK</text>
+    <path d="M761 541h136" stroke="#b89067" stroke-width="2"/>
+    <text x="829" y="570" text-anchor="middle" fill="#78634d" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">NATURAL SKINCARE</text>
+    <path d="M682 334v253" stroke="#fff" stroke-width="9" opacity=".3"/>
+  </g>
+
+  <g transform="translate(1010 520) rotate(24)">
+    <rect x="-15" y="-192" width="30" height="236" rx="14" fill="#76513a"/>
+    <path d="M-21 26h42l-4 108c-9 22-25 22-34 0Z" fill="#d6b88e"/>
+    <path d="M-21 26h42l-4 26h-34Z" fill="#b89067"/>
+  </g>
+
+  <g fill="#e9d2a9" opacity=".8">
+    <circle cx="559" cy="273" r="8"/>
+    <circle cx="516" cy="310" r="4"/>
+    <circle cx="1070" cy="300" r="6"/>
+  </g>
+</svg>

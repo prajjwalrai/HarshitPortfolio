@@ -106,11 +106,11 @@ export const skillsData = {
 export const projects = [
     {
         title: "Multan Origins — Natural Skincare Business",
-        description: "An MBA entrepreneurship and marketing project based in Panipat, Haryana, exploring how a traditional Multani Mitti-based skincare product can be developed as a business opportunity. Contributed to product understanding, branding, pricing, packaging, promotion and sales-related activities. Approximately ₹5,400 in sales so far; learned about customer preferences, pricing and entrepreneurship.",
+        description: "An MBA entrepreneurship and marketing project based in Panipat, Haryana, exploring how a traditional Multani Mitti-based skincare product can be developed as a business opportunity. Contributed to product understanding, branding, pricing, packaging, promotion and sales-related activities. Generated ₹23,400 in revenue so far; learned about customer preferences, pricing and entrepreneurship.",
         tech: ["Entrepreneurship", "Product Marketing", "Branding", "Pricing", "Sales"],
-        image: "/projects/skincare-products.jpg",
-        imageAlt: "Skincare bottles arranged with botanical leaves and stones",
-        imageSource: "https://www.pexels.com/photo/blank-perfume-bottles-8166777/",
+        image: "/projects/multan-origins-facial-clay.svg",
+        imageAlt: "Multan Origins Multani Mitti facial clay jar with a bowl of clay and applicator brush",
+        imageSource: "",
         liveUrl: "",
         githubUrl: "",
         color: "#14b8a6"

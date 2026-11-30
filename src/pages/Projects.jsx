@@ -64,15 +64,17 @@ const Projects = () => {
                                     }}
                                 />
                                 <div className="project-img-overlay" />
-                                <a
-                                    className="project-image-credit"
-                                    href={project.imageSource}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    aria-label="View illustrative stock photo source on Pexels"
-                                >
-                                    Illustrative stock photo · Pexels
-                                </a>
+                                {project.imageSource && (
+                                    <a
+                                        className="project-image-credit"
+                                        href={project.imageSource}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label="View illustrative stock photo source on Pexels"
+                                    >
+                                        Illustrative stock photo · Pexels
+                                    </a>
+                                )}
 
                                 {/* Project number overlay */}
                                 <span className="project-big-num">
